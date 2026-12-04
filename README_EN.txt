@@ -1,5 +1,8 @@
 PAMC-204 software
 
+PAMC-204 / PAMC-204A対応
+Supports PAMC-204 and PAMC-204A
+
 -Ver1.0
  -First version of software
 
